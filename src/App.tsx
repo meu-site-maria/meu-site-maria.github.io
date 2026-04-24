@@ -4,7 +4,9 @@ function App() {
 
 
   return (
-<h1>Olá, Mundo!</h1>
+    <div className='app'>
+      <h1>Socorro Deus!</h1>
+    </div>
   )
 }
 
